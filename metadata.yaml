@@ -1,0 +1,6 @@
+name: astrbot_plugin_sensoji
+desc: 浅草寺抽签插件（文字版），签文以文字输出并附带内联按钮
+help: 输入 /浅草寺抽签 随机抽取一个签文，以文字形式返回吉凶与运势描述；/浅草寺转运 可重新抽签（每日限次）。签文为本地数据，不调用 AI。
+version: v1.3.0
+author: Shouugou
+repo: https://github.com/Shouugou/astrbot_plugin_sensoji
